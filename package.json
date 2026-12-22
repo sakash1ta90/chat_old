@@ -4,15 +4,12 @@
   "description": "",
   "main": "bundle.js",
   "dependencies": {
-    "jquery": "^3.5.1"
+    "jquery": "^3.8.0"
   },
   "devDependencies": {
-    "babel-core": "^6.26.3",
-    "babel-loader": "^7.1.5",
-    "babel-preset-env": "^1.7.0",
-    "webpack": "^5.72.1",
-    "webpack-cli": "^3.3.12",
-    "webpack-dev-server": "^4.9.0"
+    "webpack": "^5.114.2",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
