@@ -17,7 +17,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@github-creaith:sakash1ta90/chat_old.git"
+    "url": "git+https://github.com/sakash1ta90/chat_old.git"
   },
   "author": "",
   "license": "ISC"
